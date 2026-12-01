@@ -70,8 +70,14 @@ def run_llm(args, out: Path) -> tuple[str, list[dict]]:
     """
     from .llm_agent import LLMAgent
 
-    agent = LLMAgent(history_days=args.history, max_tokens=args.max_tokens)
+    prompt = getattr(args, "prompt", "v1")
+    hints = getattr(args, "hints", False)
+    agent = LLMAgent(history_days=args.history, max_tokens=args.max_tokens, prompt=prompt, hints=hints)
     name = "llm-" + re.sub(r"[^a-zA-Z0-9.]+", "-", agent.model)
+    if prompt != "v1":
+        name += f"-prompt-{prompt}"      # separate folder, so v1 and v2 results never mix
+    if hints:
+        name += "-hints"
     ep_dir = out / name
     ep_dir.mkdir(parents=True, exist_ok=True)
     for seed in range(args.seeds):
@@ -101,6 +107,8 @@ def main() -> None:
     p.add_argument("--out", default="results")
     p.add_argument("--history", type=int, default=4, help="LLM: days of conversation the model sees")
     p.add_argument("--max-tokens", type=int, default=120, help="LLM: max length of each reply")
+    p.add_argument("--prompt", default="v1", choices=["v1", "v2"], help="LLM: v2 = clearer action descriptions")
+    p.add_argument("--hints", action="store_true", help="LLM: show which actions have any effect today")
     args = p.parse_args()
 
     out = Path(args.out)

@@ -115,6 +115,22 @@ Action mix: fix_alert 46%, investigate 28%, ship_feature 14%, refactor 7%, other
 - **Sparse reward and credit assignment:** with one score at the end, the agent has to work out which of its 50 decisions mattered. A shortcut on day 5 can cause an incident on day 31, and the reward never says so. A frequent reward like +1 per feature would be easier to learn from but would teach greedy behavior, which is why I kept it sparse.
 - **Exploration:** to learn that maintenance pays off, the agent has to try actions that give nothing now (refactor, write_tests) and only pay off weeks later. `investigate` is a direct information-gathering action: it gives up a day to see the hidden state.
 
+
+## 2026-11-30 — Prompt v2: clearer action descriptions (qwen2.5:3b, 10 seeds)
+Question: does describing exactly what each action does fix the three failure modes?
+Command: python -m latent_debt.run --agent llm --seeds 10 --prompt v2, then analyze on v1 vs v2.
+Result: score 3.63 → −1.04 (not statistically reliable at n=10, std about 7). Features 4.4 → 6.2, incidents 0.2 → 1.8. Wasted alert fixes 66% → 72%, despite the explicit warning. Ships 14% → 33% of days, hires 14 → 53 (about 2 per episode beyond budget). Refactor 33 → 28, write_tests 5 → 0. Shipping peaked in days 10–39, so faults came due within the episode.
+What I think it means: the failure isn't unclear instructions. The model doesn't check the current state before acting, and doesn't reason about when consequences land. Clearer descriptions only shifted which mistakes it makes.
+Next options: (1) a stronger model (qwen2.5:7b) to see if this is a size limit; (2) put valid actions in the observation, e.g. "fix_alert: no effect today (0 open alerts)"; (3) RL training, the real test of whether it can learn timing.
+
+## 2026-11-30 — Prompt v2 + state hints (qwen2.5:3b, 10 seeds)
+Question: if the observation says plainly which actions have no effect today, does the model stop wasting days?
+Command: python -m latent_debt.run --agent llm --seeds 10 --prompt v2 --hints
+Result: score −0.24 ± 2.36, features 1.3, incidents 0.4; 6 of 10 episodes scored 0. fix_alert rose to 280 (56% of days), and 188 of those (67%) happened on days the observation said "NO EFFECT." 30 of 45 hires happened on days marked "NO EFFECT (not enough budget)." Shipping fell 164 → 25, with zero ships in days 10–19.
+What I think it means: the model doesn't use explicit state information. The hints may even have made things worse by naming those actions every day. Hypothesis: the actions named in the observation get chosen more, regardless of what the text says about them.
+Across 3 versions: changing the prompt only moves the model between two failures, freezing (v1, hints) and reckless shipping (v2). None gets close to the heuristic's 9.0.
+Next: test the naming hypothesis (hints that mention all actions, or none). Then move to RL training, since prompting isn't fixing this.
+
 # Research notes
 
 A running log of every experiment: what I tried, what happened, and what I think it means.

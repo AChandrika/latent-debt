@@ -35,3 +35,42 @@ def test_llm_run_saves_each_episode_and_resumes(tmp_path, monkeypatch, capsys):
     _, results = run_llm(args, tmp_path)
     assert len(results) == 3
     assert capsys.readouterr().out.count("already done") == 2
+
+
+def test_prompt_v2_changes_only_the_action_descriptions(tmp_path, monkeypatch):
+    from latent_debt.text_wrapper import PROMPTS
+
+    v1, v2 = PROMPTS["v1"], PROMPTS["v2"]
+    assert v1 != v2 and "does NOTHING" in v2 and "HIGHER numbers mean WORSE" in v2
+    assert v1.split("Available actions")[0] == v2.split("Available actions")[0]   # same task framing
+    assert v1.endswith(v2[-80:])                                                    # same reply format
+
+    monkeypatch.setitem(sys.modules, "openai", types.SimpleNamespace(OpenAI=_FakeOpenAI))
+    monkeypatch.setenv("LLM_MODEL", "fake:1b")
+    from latent_debt.run import run_llm
+
+    name, _ = run_llm(Namespace(seeds=1, history=4, max_tokens=50, prompt="v2"), tmp_path)
+    assert name == "llm-fake-1b-prompt-v2"
+
+
+def test_hints_flag_validity_only(tmp_path, monkeypatch):
+    from latent_debt.env import LatentDebtEnv
+    from latent_debt.text_wrapper import render
+
+    obs = LatentDebtEnv().reset(seed=0)
+    assert "Action notes" not in render(obs)
+    with_hints = render(obs, hints=True)
+    assert "fix_alert: NO EFFECT today" in with_hints       # no alerts on day 0
+    assert "hire: possible" in with_hints                   # budget starts at 100
+
+    obs["open_alerts"] = {"api": 0, "database": 2, "frontend": 1}
+    obs["budget"] = 10
+    text = render(obs, hints=True)
+    assert "1 of 3 open alerts (in database)" in text and "hire: NO EFFECT" in text
+
+    monkeypatch.setitem(sys.modules, "openai", types.SimpleNamespace(OpenAI=_FakeOpenAI))
+    monkeypatch.setenv("LLM_MODEL", "fake:1b")
+    from latent_debt.run import run_llm
+
+    name, _ = run_llm(Namespace(seeds=1, history=4, max_tokens=50, prompt="v2", hints=True), tmp_path)
+    assert name == "llm-fake-1b-prompt-v2-hints"

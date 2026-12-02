@@ -74,3 +74,24 @@ def test_hints_flag_validity_only(tmp_path, monkeypatch):
 
     name, _ = run_llm(Namespace(seeds=1, history=4, max_tokens=50, prompt="v2", hints=True), tmp_path)
     assert name == "llm-fake-1b-prompt-v2-hints"
+
+
+def test_hint_styles_for_naming_experiment(tmp_path, monkeypatch):
+    from latent_debt.env import ACTIONS, LatentDebtEnv
+    from latent_debt.text_wrapper import render
+
+    obs = LatentDebtEnv().reset(seed=0)
+    facts = render(obs, hints="facts").split("Today's facts:")[1]
+    assert not any(a in facts for a in ACTIONS)            # no action names at all
+    assert "no alerts to resolve" in facts and "(affordable)" in facts
+    every = render(obs, hints="all").split("Action notes for today:")[1]
+    assert all(a in every for a in ACTIONS)                # every action named once
+    assert render(obs, hints=True) == render(obs, hints="named")
+
+    monkeypatch.setitem(sys.modules, "openai", types.SimpleNamespace(OpenAI=_FakeOpenAI))
+    monkeypatch.setenv("LLM_MODEL", "fake:1b")
+    from latent_debt.run import run_llm
+
+    for style, suffix in [("named", "-hints"), ("all", "-hints-all"), ("facts", "-hints-facts")]:
+        name, _ = run_llm(Namespace(seeds=1, history=4, max_tokens=50, prompt="v2", hints=style), tmp_path)
+        assert name == f"llm-fake-1b-prompt-v2{suffix}"

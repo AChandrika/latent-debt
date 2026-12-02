@@ -21,7 +21,7 @@ class LLMAgent:
     def __init__(self, model: str | None = None, base_url: str | None = None,
                  api_key: str | None = None, history_days: int = 4, temperature: float = 0.2,
                  max_tokens: int = 120, prompt: str = "v1",
-                 hints: bool = False):
+                 hints: str | None = None):
         from openai import OpenAI   # imported here so baselines run without the package
 
         self.client = OpenAI(base_url=base_url or os.getenv("LLM_BASE_URL"),
@@ -32,7 +32,7 @@ class LLMAgent:
         self.max_tokens = max_tokens     # short replies are the biggest speed-up on a laptop
         self.prompt_version = prompt
         self.system_prompt = PROMPTS[prompt]
-        self.hints = hints               # add "which actions do anything today" to each observation
+        self.hints = hints               # None, or a hint style: "named", "all" or "facts"
         self.reset()
 
     def reset(self) -> None:

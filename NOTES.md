@@ -1,4 +1,25 @@
 ## 2026-12-02 — Replication on Mac (M5), all 4 prompt versions, 10 seeds each
+
+**Why:** check which Windows findings hold on different hardware.
+**Setup:** same code and settings, run on a Mac M5 (about 1.6 min per episode vs about 10 min on a Windows CPU). Results in `results_mac/`.
+**Baselines:** identical to Windows (greedy -26.03, random 3.98, heuristic 9.03), so the environment is fully deterministic.
+
+| | Windows | Mac |
+|---|---|---|
+| v1: wasted alert fixes | 153 of 232 (66%) | 142 of 228 (62%) |
+| Named hints: fix_alert total | 280 | 279 |
+| Named hints: features shipped | 1.30 | 0.08 |
+| Facts (no names): fix_alert total | 83 | 48 |
+| v2: score / incidents | -1.04 / 1.8 | 5.01 / 0 |
+| Best LLM score (heuristic is 9.03) | 3.63 (v1) | 5.01 (v2) |
+
+**Replicated:** the model wastes about 2/3 of its alert fixes. Named hints drive fix_alert to about 280 on both machines, with about 70% wasted and shipping near zero. Removing action names cuts fix_alert by 70% (Windows) and 83% (Mac). Unaffordable hiring stays high. No LLM version beats the heuristic.
+**Did not replicate:** "v2 makes the model reckless." On the Mac, v2 had 0 incidents and was the best LLM version. The v1 vs v2 score ranking flipped.
+**What I think it means:** behavior patterns (what the model chooses and why) are robust across machines. Score differences between prompt versions at 10 seeds are not. Future comparisons need 20+ seeds, or should focus on behavior metrics.
+**Note:** a few seeds took 28-49 min because the Mac went to sleep. Results unaffected.
+
+
+## 2026-12-02 — Replication on Mac (M5), all 4 prompt versions, 10 seeds each
 Why: check which Windows findings hold on different hardware.
 Baselines: identical to Windows (deterministic environment).
 Replicated: v1 wastes about 2/3 of alert fixes (66% Windows, 62% Mac). Named hints drive fix_alert to about 280 on both machines (280 vs 279), with about 70% wasted and shipping near zero. Facts without names cut fix_alert by 70% (Windows) and 83% (Mac). Unaffordable hiring stays high. No LLM version beats the heuristic (9.03).

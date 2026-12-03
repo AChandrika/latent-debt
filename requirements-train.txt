@@ -1,0 +1,7 @@
+# For fine-tuning (needs Python 3.11 or newer)
+torch
+transformers>=4.56.2
+trl>=1.0
+peft
+datasets
+accelerate

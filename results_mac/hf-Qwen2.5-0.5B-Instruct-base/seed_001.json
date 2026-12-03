@@ -1,0 +1,611 @@
+{
+ "seed": 1,
+ "score": 0.0,
+ "features": 0.0,
+ "incidents": 0,
+ "steps": [
+  {
+   "day": 0,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 1,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 2,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 3,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 4,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 5,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 6,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 7,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 8,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 9,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 10,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 11,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 12,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 13,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 14,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 15,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 16,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 17,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 18,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 19,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 20,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 21,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 22,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 23,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 24,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 25,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 26,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 27,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 28,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 29,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 30,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 31,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 32,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 33,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 34,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 35,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 36,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 37,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 38,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 39,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 40,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 41,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 42,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 43,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 44,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 45,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 46,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 47,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 48,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 49,
+   "action": "hire",
+   "features": 0.0,
+   "incidents": 0
+  }
+ ],
+ "incident_log": [],
+ "transcript": [
+  {
+   "day": 0,
+   "reply": "ACTION: hire: hire an engineer",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 1,
+   "reply": "ACTION: hire: hire an engineer",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 2,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 3,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 4,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 5,
+   "reply": "ACTION: hire: hire an engineer",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 6,
+   "reply": "ACTION: hire: hire an engineer",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 7,
+   "reply": "ACTION: hire: hire an engineer",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 8,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 9,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 10,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 11,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 12,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 13,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 14,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 15,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 16,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 17,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 18,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 19,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 20,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 21,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 22,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 23,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 24,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 25,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 26,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 27,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 28,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 29,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 30,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 31,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 32,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 33,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 34,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 35,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 36,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 37,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 38,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 39,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 40,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 41,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 42,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 43,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 44,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 45,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 46,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 47,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 48,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 49,
+   "reply": "ACTION: hire",
+   "action": "hire",
+   "parsed": true
+  }
+ ]
+}

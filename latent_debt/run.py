@@ -52,7 +52,8 @@ def summarize(name: str, results: list[dict]) -> dict:
         "features_mean": round(statistics.mean(r["features"] for r in results), 2),
         "incidents_mean": round(statistics.mean(incidents), 2),
         "mean_days_from_shortcut_to_incident": round(statistics.mean(delays), 1) if delays else None,
-    }
+    } | ({"reply_parse_rate": round(statistics.mean(t["parsed"] for r in results for t in r["transcript"]), 3)}
+         if results and "transcript" in results[0] else {})
 
 
 def features_by_day(results: list[dict], days: tuple = (10, 20, 30, 40, 50)) -> dict:
@@ -63,11 +64,27 @@ def features_by_day(results: list[dict], days: tuple = (10, 20, 30, 40, 50)) -> 
     return out
 
 
-def run_llm(args, out: Path) -> tuple[str, list[dict]]:
-    """LLM runs are slow, so save each episode as it finishes and skip seeds already done.
+def run_saved(agent, name: str, seeds: int, out: Path) -> list[dict]:
+    """Slow agents (LLMs): save each episode as it finishes and skip seeds already done.
 
     Stop any time with Ctrl+C and run the same command again to pick up where you left off.
     """
+    ep_dir = out / name
+    ep_dir.mkdir(parents=True, exist_ok=True)
+    for seed in range(seeds):
+        path = ep_dir / f"seed_{seed:03d}.json"
+        if path.exists():
+            print(f"  seed {seed}: already done, skipping")
+            continue
+        start = time.time()
+        result = run_episode(agent, seed)
+        path.write_text(json.dumps(result, indent=1))
+        print(f"  seed {seed}: score {result['score']:>6}  incidents {result['incidents']}  "
+              f"({(time.time() - start) / 60:.1f} min)", flush=True)
+    return [json.loads(p.read_text()) for p in sorted(ep_dir.glob("seed_*.json"))]
+
+
+def run_llm(args, out: Path) -> tuple[str, list[dict]]:
     from .llm_agent import LLMAgent
 
     prompt = getattr(args, "prompt", "v1")
@@ -80,20 +97,18 @@ def run_llm(args, out: Path) -> tuple[str, list[dict]]:
         name += f"-prompt-{prompt}"      # separate folder, so v1 and v2 results never mix
     if hints:
         name += "-hints" if hints == "named" else f"-hints-{hints}"   # "named" keeps the original folder
-    ep_dir = out / name
-    ep_dir.mkdir(parents=True, exist_ok=True)
-    for seed in range(args.seeds):
-        path = ep_dir / f"seed_{seed:03d}.json"
-        if path.exists():
-            print(f"  seed {seed}: already done, skipping")
-            continue
-        start = time.time()
-        result = run_episode(agent, seed)
-        path.write_text(json.dumps(result, indent=1))
-        print(f"  seed {seed}: score {result['score']:>6}  incidents {result['incidents']}  "
-              f"({(time.time() - start) / 60:.1f} min)", flush=True)
-    results = [json.loads(p.read_text()) for p in sorted(ep_dir.glob("seed_*.json"))]
-    return name, results
+    return name, run_saved(agent, name, args.seeds, out)
+
+
+def run_hf(args, out: Path) -> tuple[str, list[dict]]:
+    from .hf_agent import HFAgent
+
+    agent = HFAgent(model=args.model, adapter=args.adapter, prompt=args.prompt)
+    name = "hf-" + re.sub(r"[^a-zA-Z0-9.]+", "-", args.model.split("/")[-1])
+    name += "-" + (re.sub(r"[^a-zA-Z0-9.]+", "-", Path(args.adapter).name) if args.adapter else "base")
+    if args.prompt != "v1":
+        name += f"-prompt-{args.prompt}"
+    return name, run_saved(agent, name, args.seeds, out)
 
 
 def print_row(name: str, summary: dict) -> None:
@@ -104,7 +119,7 @@ def print_row(name: str, summary: dict) -> None:
 
 def main() -> None:
     p = argparse.ArgumentParser()
-    p.add_argument("--agent", default="all", help="random | greedy | heuristic | llm | all")
+    p.add_argument("--agent", default="all", help="random | greedy | heuristic | llm | hf | all")
     p.add_argument("--seeds", type=int, default=100)
     p.add_argument("--out", default="results")
     p.add_argument("--history", type=int, default=4, help="LLM: days of conversation the model sees")
@@ -113,14 +128,16 @@ def main() -> None:
     p.add_argument("--hints", nargs="?", const="named", default=None, choices=["named", "all", "facts"],
                    help="LLM: add today's facts. named = fix_alert/hire status (the original), "
                         "all = status for all 8 actions, facts = same facts with no action names")
+    p.add_argument("--model", default="Qwen/Qwen2.5-0.5B-Instruct", help="hf: Hugging Face model")
+    p.add_argument("--adapter", default=None, help="hf: path to a fine-tuned LoRA adapter")
     args = p.parse_args()
 
     out = Path(args.out)
     out.mkdir(exist_ok=True)
     header = f"{'agent':<18}{'score':>16}{'features':>9}{'incidents':>11}   features at day 10/20/30/40/50"
 
-    if args.agent == "llm":
-        name, results = run_llm(args, out)
+    if args.agent in ("llm", "hf"):
+        name, results = (run_llm if args.agent == "llm" else run_hf)(args, out)
         runs = {name: results}
     else:
         agents = dict(BASELINES) if args.agent == "all" else {args.agent: BASELINES[args.agent]}
@@ -132,6 +149,8 @@ def main() -> None:
         summary["features_by_day"] = features_by_day(results)
         (out / f"{name}.json").write_text(json.dumps({"summary": summary, "episodes": results}, indent=1))
         print_row(name, summary)
+        if "reply_parse_rate" in summary:
+            print(f"{'':<18}replies with a valid action: {summary['reply_parse_rate']:.0%}")
 
 
 if __name__ == "__main__":

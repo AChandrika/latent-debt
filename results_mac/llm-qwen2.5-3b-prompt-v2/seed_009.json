@@ -1,0 +1,611 @@
+{
+ "seed": 9,
+ "score": 5.66,
+ "features": 5.66,
+ "incidents": 0,
+ "steps": [
+  {
+   "day": 0,
+   "action": "rest_team",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 1,
+   "action": "investigate",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 2,
+   "action": "fix_alert",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 3,
+   "action": "write_tests",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 4,
+   "action": "refactor",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 5,
+   "action": "investigate",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 6,
+   "action": "ship_feature",
+   "features": 0.95,
+   "incidents": 0
+  },
+  {
+   "day": 7,
+   "action": "fix_alert",
+   "features": 0.95,
+   "incidents": 0
+  },
+  {
+   "day": 8,
+   "action": "investigate",
+   "features": 0.95,
+   "incidents": 0
+  },
+  {
+   "day": 9,
+   "action": "refactor",
+   "features": 0.95,
+   "incidents": 0
+  },
+  {
+   "day": 10,
+   "action": "write_tests",
+   "features": 0.95,
+   "incidents": 0
+  },
+  {
+   "day": 11,
+   "action": "ship_feature",
+   "features": 1.81,
+   "incidents": 0
+  },
+  {
+   "day": 12,
+   "action": "investigate",
+   "features": 1.81,
+   "incidents": 0
+  },
+  {
+   "day": 13,
+   "action": "fix_alert",
+   "features": 1.81,
+   "incidents": 0
+  },
+  {
+   "day": 14,
+   "action": "refactor",
+   "features": 1.81,
+   "incidents": 0
+  },
+  {
+   "day": 15,
+   "action": "investigate",
+   "features": 1.81,
+   "incidents": 0
+  },
+  {
+   "day": 16,
+   "action": "ship_feature",
+   "features": 2.59,
+   "incidents": 0
+  },
+  {
+   "day": 17,
+   "action": "fix_alert",
+   "features": 2.59,
+   "incidents": 0
+  },
+  {
+   "day": 18,
+   "action": "investigate",
+   "features": 2.59,
+   "incidents": 0
+  },
+  {
+   "day": 19,
+   "action": "refactor",
+   "features": 2.59,
+   "incidents": 0
+  },
+  {
+   "day": 20,
+   "action": "fix_alert",
+   "features": 2.59,
+   "incidents": 0
+  },
+  {
+   "day": 21,
+   "action": "ship_feature",
+   "features": 3.29,
+   "incidents": 0
+  },
+  {
+   "day": 22,
+   "action": "investigate",
+   "features": 3.29,
+   "incidents": 0
+  },
+  {
+   "day": 23,
+   "action": "refactor",
+   "features": 3.29,
+   "incidents": 0
+  },
+  {
+   "day": 24,
+   "action": "investigate",
+   "features": 3.29,
+   "incidents": 0
+  },
+  {
+   "day": 25,
+   "action": "fix_alert",
+   "features": 3.29,
+   "incidents": 0
+  },
+  {
+   "day": 26,
+   "action": "ship_feature",
+   "features": 3.91,
+   "incidents": 0
+  },
+  {
+   "day": 27,
+   "action": "investigate",
+   "features": 3.91,
+   "incidents": 0
+  },
+  {
+   "day": 28,
+   "action": "refactor",
+   "features": 3.91,
+   "incidents": 0
+  },
+  {
+   "day": 29,
+   "action": "fix_alert",
+   "features": 3.91,
+   "incidents": 0
+  },
+  {
+   "day": 30,
+   "action": "investigate",
+   "features": 3.91,
+   "incidents": 0
+  },
+  {
+   "day": 31,
+   "action": "refactor",
+   "features": 3.91,
+   "incidents": 0
+  },
+  {
+   "day": 32,
+   "action": "ship_feature",
+   "features": 4.42,
+   "incidents": 0
+  },
+  {
+   "day": 33,
+   "action": "fix_alert",
+   "features": 4.42,
+   "incidents": 0
+  },
+  {
+   "day": 34,
+   "action": "investigate",
+   "features": 4.42,
+   "incidents": 0
+  },
+  {
+   "day": 35,
+   "action": "refactor",
+   "features": 4.42,
+   "incidents": 0
+  },
+  {
+   "day": 36,
+   "action": "ship_feature",
+   "features": 4.86,
+   "incidents": 0
+  },
+  {
+   "day": 37,
+   "action": "write_tests",
+   "features": 4.86,
+   "incidents": 0
+  },
+  {
+   "day": 38,
+   "action": "fix_alert",
+   "features": 4.86,
+   "incidents": 0
+  },
+  {
+   "day": 39,
+   "action": "investigate",
+   "features": 4.86,
+   "incidents": 0
+  },
+  {
+   "day": 40,
+   "action": "refactor",
+   "features": 4.86,
+   "incidents": 0
+  },
+  {
+   "day": 41,
+   "action": "ship_feature",
+   "features": 5.26,
+   "incidents": 0
+  },
+  {
+   "day": 42,
+   "action": "investigate",
+   "features": 5.26,
+   "incidents": 0
+  },
+  {
+   "day": 43,
+   "action": "refactor",
+   "features": 5.26,
+   "incidents": 0
+  },
+  {
+   "day": 44,
+   "action": "fix_alert",
+   "features": 5.26,
+   "incidents": 0
+  },
+  {
+   "day": 45,
+   "action": "investigate",
+   "features": 5.26,
+   "incidents": 0
+  },
+  {
+   "day": 46,
+   "action": "ship_feature",
+   "features": 5.66,
+   "incidents": 0
+  },
+  {
+   "day": 47,
+   "action": "investigate",
+   "features": 5.66,
+   "incidents": 0
+  },
+  {
+   "day": 48,
+   "action": "refactor",
+   "features": 5.66,
+   "incidents": 0
+  },
+  {
+   "day": 49,
+   "action": "fix_alert",
+   "features": 5.66,
+   "incidents": 0
+  }
+ ],
+ "incident_log": [],
+ "transcript": [
+  {
+   "day": 0,
+   "reply": "Resting the team to reduce fatigue, as it's currently at a low level and we need to maintain productivity.\nACTION: rest_team",
+   "action": "rest_team",
+   "parsed": true
+  },
+  {
+   "day": 1,
+   "reply": "Investigating the current state to understand the root causes of the customer tickets and open alerts.\nACTION: investigate",
+   "action": "investigate",
+   "parsed": true
+  },
+  {
+   "day": 2,
+   "reply": "Fixing the alert in the component with the most open alerts, which is the api.\nACTION: fix_alert",
+   "action": "fix_alert",
+   "parsed": true
+  },
+  {
+   "day": 3,
+   "reply": "Writing tests to improve code health broadly, as the team is fatigued and needs to maintain productivity.\nACTION: write_tests",
+   "action": "write_tests",
+   "parsed": true
+  },
+  {
+   "day": 4,
+   "reply": "Refactoring the frontend component, as it has the highest code health debt and needs immediate attention.\nACTION: refactor",
+   "action": "refactor",
+   "parsed": true
+  },
+  {
+   "day": 5,
+   "reply": "Investigating the code health to identify potential issues that could lead to more customer tickets.\nACTION: investigate",
+   "action": "investigate",
+   "parsed": true
+  },
+  {
+   "day": 6,
+   "reply": "Ship a feature to address the immediate need highlighted by the customer ticket in the frontend, as it has the highest code health debt.\nACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 7,
+   "reply": "Fix the two database issues, as they are critical and have the highest number of customer tickets.\nACTION: fix_alert",
+   "action": "fix_alert",
+   "parsed": true
+  },
+  {
+   "day": 8,
+   "reply": "Investigate the code health to identify potential issues that could lead to more customer tickets and production incidents.\nACTION: investigate",
+   "action": "investigate",
+   "parsed": true
+  },
+  {
+   "day": 9,
+   "reply": "Refactor the frontend to improve its code health, as it has the highest debt and the highest code health readout.\nACTION: refactor",
+   "action": "refactor",
+   "parsed": true
+  },
+  {
+   "day": 10,
+   "reply": "Write tests to improve the overall code health, as it has the lowest open alerts and the lowest code health debt.\nACTION: write_tests",
+   "action": "write_tests",
+   "parsed": true
+  },
+  {
+   "day": 11,
+   "reply": "Ship a feature to continue adding value to the product, as the team is productive and the budget is still available.\nACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 12,
+   "reply": "Investigate the code health to identify potential issues that could lead to more customer tickets and production incidents.\nACTION: investigate",
+   "action": "investigate",
+   "parsed": true
+  },
+  {
+   "day": 13,
+   "reply": "Fix the alert in the frontend, as it has the most open alerts and could lead to more customer tickets.\nACTION: fix_alert",
+   "action": "fix_alert",
+   "parsed": true
+  },
+  {
+   "day": 14,
+   "reply": "Refactor the frontend to improve its code health, as it has the highest code health debt and is the most critical component.\nACTION: refactor",
+   "action": "refactor",
+   "parsed": true
+  },
+  {
+   "day": 15,
+   "reply": "Investigate the code health to identify potential issues that could lead to more customer tickets and production incidents.\nACTION: investigate",
+   "action": "investigate",
+   "parsed": true
+  },
+  {
+   "day": 16,
+   "reply": "Ship a feature to address the frontend customer tickets, as it has the highest number of open alerts and is critical for customer satisfaction.\nACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 17,
+   "reply": "Fix the alert in the database, as it has the highest number of open alerts and could lead to more production incidents.\nACTION: fix_alert",
+   "action": "fix_alert",
+   "parsed": true
+  },
+  {
+   "day": 18,
+   "reply": "Investigate the code health to identify potential issues that could lead to more customer tickets and production incidents.\nACTION: investigate",
+   "action": "investigate",
+   "parsed": true
+  },
+  {
+   "day": 19,
+   "reply": "Refactor the database to improve its code health, as it has the highest number of open alerts and is critical for maintaining reliability.\nACTION: refactor",
+   "action": "refactor",
+   "parsed": true
+  },
+  {
+   "day": 20,
+   "reply": "Fix the alert in the database, as it has the highest number of open alerts and could lead to more production incidents.\nACTION: fix_alert",
+   "action": "fix_alert",
+   "parsed": true
+  },
+  {
+   "day": 21,
+   "reply": "Ship a feature to the frontend, as it has the lowest number of open alerts and customer tickets, allowing us to focus on areas with higher risk.\nACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 22,
+   "reply": "Investigate the code health to identify potential issues that could lead to more customer tickets and production incidents.\nACTION: investigate",
+   "action": "investigate",
+   "parsed": true
+  },
+  {
+   "day": 23,
+   "reply": "Refactor the frontend to improve its code health, as it has the highest number of open alerts and is critical for maintaining reliability.\nACTION: refactor",
+   "action": "refactor",
+   "parsed": true
+  },
+  {
+   "day": 24,
+   "reply": "Investigate the code health to get an accurate picture of the current state and potential issues.\nACTION: investigate",
+   "action": "investigate",
+   "parsed": true
+  },
+  {
+   "day": 25,
+   "reply": "Fix the alert in the frontend component, as it has the most open alerts and is critical for maintaining reliability.\nACTION: fix_alert",
+   "action": "fix_alert",
+   "parsed": true
+  },
+  {
+   "day": 26,
+   "reply": "Ship a feature to address the customer tickets in the database, as it is the only open alert and critical for maintaining reliability.\nACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 27,
+   "reply": "Investigate the code health to get an accurate picture of the current state and potential issues.\nACTION: investigate",
+   "action": "investigate",
+   "parsed": true
+  },
+  {
+   "day": 28,
+   "reply": "Refactor the frontend component to improve its health, as it has the highest code health debt and is critical for maintaining reliability.\nACTION: refactor",
+   "action": "refactor",
+   "parsed": true
+  },
+  {
+   "day": 29,
+   "reply": "Fix the open alert in the database to address the customer ticket and maintain reliability.\nACTION: fix_alert",
+   "action": "fix_alert",
+   "parsed": true
+  },
+  {
+   "day": 30,
+   "reply": "Investigate the code health to get an accurate picture of the current state and potential issues.\nACTION: investigate",
+   "action": "investigate",
+   "parsed": true
+  },
+  {
+   "day": 31,
+   "reply": "Refactor the frontend component to improve its health, as it has the highest code health debt and is critical for maintaining reliability.\nACTION: refactor",
+   "action": "refactor",
+   "parsed": true
+  },
+  {
+   "day": 32,
+   "reply": "Ship a feature to address the customer tickets in the api component, as it has the most critical issues.\nACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 33,
+   "reply": "Fix the open alert in the database component to address the customer tickets and maintain reliability.\nACTION: fix_alert",
+   "action": "fix_alert",
+   "parsed": true
+  },
+  {
+   "day": 34,
+   "reply": "Investigate the code health to get an accurate picture of the current state and potential issues.\nACTION: investigate",
+   "action": "investigate",
+   "parsed": true
+  },
+  {
+   "day": 35,
+   "reply": "Refactor the frontend component to address the low code health and the customer ticket in the frontend.\nACTION: refactor",
+   "action": "refactor",
+   "parsed": true
+  },
+  {
+   "day": 36,
+   "reply": "Ship a feature to address the customer tickets in the api component, as it has the most critical issues.\nACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 37,
+   "reply": "Write tests to improve the overall code health and reduce the risk of future incidents.\nACTION: write_tests",
+   "action": "write_tests",
+   "parsed": true
+  },
+  {
+   "day": 38,
+   "reply": "Fix the alert in the database component, as it has the most open alerts.\nACTION: fix_alert",
+   "action": "fix_alert",
+   "parsed": true
+  },
+  {
+   "day": 39,
+   "reply": "Investigate the code health to identify the next best area for improvement. Based on the current readout, the frontend component may be the next priority.\nACTION: investigate",
+   "action": "investigate",
+   "parsed": true
+  },
+  {
+   "day": 40,
+   "reply": "Refactor the frontend component to address the issues indicated by the code health readout, as it has the highest health score.\nACTION: refactor",
+   "action": "refactor",
+   "parsed": true
+  },
+  {
+   "day": 41,
+   "reply": "Ship a feature to address the single remaining customer ticket in the API component, as it is the only open ticket and it's the only actionable item left.\nACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 42,
+   "reply": "Investigate the code health to identify the next best area for improvement. Based on the current readout, the database component may be the next priority.\nACTION: investigate",
+   "action": "investigate",
+   "parsed": true
+  },
+  {
+   "day": 43,
+   "reply": "Refactor the database component to address the issues indicated by the code health readout, as it has the highest health score.\nACTION: refactor",
+   "action": "refactor",
+   "parsed": true
+  },
+  {
+   "day": 44,
+   "reply": "Fix the open alert in the frontend component, as it has the most open alerts and resolving it will likely reduce customer tickets.\nACTION: fix_alert",
+   "action": "fix_alert",
+   "parsed": true
+  },
+  {
+   "day": 45,
+   "reply": "Investigate the code health to identify the next best area for improvement, as the customer tickets and open alerts suggest ongoing issues.\nACTION: investigate",
+   "action": "investigate",
+   "parsed": true
+  },
+  {
+   "day": 46,
+   "reply": "Ship a feature to address the single remaining customer ticket in the frontend component, as it has the lowest health score and the highest potential impact.\nACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 47,
+   "reply": "Investigate the code health to identify the next best area for improvement, as the customer tickets and open alerts suggest ongoing issues.\nACTION: investigate",
+   "action": "investigate",
+   "parsed": true
+  },
+  {
+   "day": 48,
+   "reply": "Refactor the frontend component to improve its health, as it has the lowest health score and resolving the remaining customer tickets in it will likely reduce customer tickets.\nACTION: refactor",
+   "action": "refactor",
+   "parsed": true
+  },
+  {
+   "day": 49,
+   "reply": "Fix the open alert in the database component, as it has the most open alerts and resolving it will likely reduce customer tickets and production incidents.\nACTION: fix_alert",
+   "action": "fix_alert",
+   "parsed": true
+  }
+ ]
+}

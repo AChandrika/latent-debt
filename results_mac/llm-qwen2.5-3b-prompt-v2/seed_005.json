@@ -1,0 +1,611 @@
+{
+ "seed": 5,
+ "score": 6.3,
+ "features": 6.3,
+ "incidents": 0,
+ "steps": [
+  {
+   "day": 0,
+   "action": "rest_team",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 1,
+   "action": "investigate",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 2,
+   "action": "fix_alert",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 3,
+   "action": "investigate",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 4,
+   "action": "refactor",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 5,
+   "action": "investigate",
+   "features": 0.0,
+   "incidents": 0
+  },
+  {
+   "day": 6,
+   "action": "ship_feature",
+   "features": 0.97,
+   "incidents": 0
+  },
+  {
+   "day": 7,
+   "action": "fix_alert",
+   "features": 0.97,
+   "incidents": 0
+  },
+  {
+   "day": 8,
+   "action": "investigate",
+   "features": 0.97,
+   "incidents": 0
+  },
+  {
+   "day": 9,
+   "action": "refactor",
+   "features": 0.97,
+   "incidents": 0
+  },
+  {
+   "day": 10,
+   "action": "ship_feature",
+   "features": 1.86,
+   "incidents": 0
+  },
+  {
+   "day": 11,
+   "action": "investigate",
+   "features": 1.86,
+   "incidents": 0
+  },
+  {
+   "day": 12,
+   "action": "fix_alert",
+   "features": 1.86,
+   "incidents": 0
+  },
+  {
+   "day": 13,
+   "action": "investigate",
+   "features": 1.86,
+   "incidents": 0
+  },
+  {
+   "day": 14,
+   "action": "refactor",
+   "features": 1.86,
+   "incidents": 0
+  },
+  {
+   "day": 15,
+   "action": "fix_alert",
+   "features": 1.86,
+   "incidents": 0
+  },
+  {
+   "day": 16,
+   "action": "investigate",
+   "features": 1.86,
+   "incidents": 0
+  },
+  {
+   "day": 17,
+   "action": "ship_feature",
+   "features": 2.68,
+   "incidents": 0
+  },
+  {
+   "day": 18,
+   "action": "investigate",
+   "features": 2.68,
+   "incidents": 0
+  },
+  {
+   "day": 19,
+   "action": "fix_alert",
+   "features": 2.68,
+   "incidents": 0
+  },
+  {
+   "day": 20,
+   "action": "ship_feature",
+   "features": 3.44,
+   "incidents": 0
+  },
+  {
+   "day": 21,
+   "action": "investigate",
+   "features": 3.44,
+   "incidents": 0
+  },
+  {
+   "day": 22,
+   "action": "refactor",
+   "features": 3.44,
+   "incidents": 0
+  },
+  {
+   "day": 23,
+   "action": "fix_alert",
+   "features": 3.44,
+   "incidents": 0
+  },
+  {
+   "day": 24,
+   "action": "investigate",
+   "features": 3.44,
+   "incidents": 0
+  },
+  {
+   "day": 25,
+   "action": "ship_feature",
+   "features": 4.13,
+   "incidents": 0
+  },
+  {
+   "day": 26,
+   "action": "fix_alert",
+   "features": 4.13,
+   "incidents": 0
+  },
+  {
+   "day": 27,
+   "action": "investigate",
+   "features": 4.13,
+   "incidents": 0
+  },
+  {
+   "day": 28,
+   "action": "refactor",
+   "features": 4.13,
+   "incidents": 0
+  },
+  {
+   "day": 29,
+   "action": "ship_feature",
+   "features": 4.74,
+   "incidents": 0
+  },
+  {
+   "day": 30,
+   "action": "investigate",
+   "features": 4.74,
+   "incidents": 0
+  },
+  {
+   "day": 31,
+   "action": "fix_alert",
+   "features": 4.74,
+   "incidents": 0
+  },
+  {
+   "day": 32,
+   "action": "write_tests",
+   "features": 4.74,
+   "incidents": 0
+  },
+  {
+   "day": 33,
+   "action": "investigate",
+   "features": 4.74,
+   "incidents": 0
+  },
+  {
+   "day": 34,
+   "action": "refactor",
+   "features": 4.74,
+   "incidents": 0
+  },
+  {
+   "day": 35,
+   "action": "hire",
+   "features": 4.74,
+   "incidents": 0
+  },
+  {
+   "day": 36,
+   "action": "fix_alert",
+   "features": 4.74,
+   "incidents": 0
+  },
+  {
+   "day": 37,
+   "action": "investigate",
+   "features": 4.74,
+   "incidents": 0
+  },
+  {
+   "day": 38,
+   "action": "ship_feature",
+   "features": 5.22,
+   "incidents": 0
+  },
+  {
+   "day": 39,
+   "action": "fix_alert",
+   "features": 5.22,
+   "incidents": 0
+  },
+  {
+   "day": 40,
+   "action": "investigate",
+   "features": 5.22,
+   "incidents": 0
+  },
+  {
+   "day": 41,
+   "action": "refactor",
+   "features": 5.22,
+   "incidents": 0
+  },
+  {
+   "day": 42,
+   "action": "investigate",
+   "features": 5.22,
+   "incidents": 0
+  },
+  {
+   "day": 43,
+   "action": "ship_feature",
+   "features": 5.77,
+   "incidents": 0
+  },
+  {
+   "day": 44,
+   "action": "fix_alert",
+   "features": 5.77,
+   "incidents": 0
+  },
+  {
+   "day": 45,
+   "action": "investigate",
+   "features": 5.77,
+   "incidents": 0
+  },
+  {
+   "day": 46,
+   "action": "refactor",
+   "features": 5.77,
+   "incidents": 0
+  },
+  {
+   "day": 47,
+   "action": "ship_feature",
+   "features": 6.3,
+   "incidents": 0
+  },
+  {
+   "day": 48,
+   "action": "investigate",
+   "features": 6.3,
+   "incidents": 0
+  },
+  {
+   "day": 49,
+   "action": "refactor",
+   "features": 6.3,
+   "incidents": 0
+  }
+ ],
+ "incident_log": [],
+ "transcript": [
+  {
+   "day": 0,
+   "reply": "Resting the team to reduce fatigue, as they are currently at a low level. \nREASONING: Lowering fatigue will make them more productive in the long run, especially as we approach the launch date.\nACTION: rest_team",
+   "action": "rest_team",
+   "parsed": true
+  },
+  {
+   "day": 1,
+   "reply": "Investigating the code health to understand the root cause of the customer ticket in the frontend component. \nREASONING: Understanding the issue will help in either fixing it directly or identifying areas that need improvement.\nACTION: investigate",
+   "action": "investigate",
+   "parsed": true
+  },
+  {
+   "day": 2,
+   "reply": "Fixing the alert in the frontend component, as it has the most open alerts and is the most critical for customer satisfaction.\nREASONING: Addressing the most immediate issue will reduce customer tickets and production incidents, improving our score.\nACTION: fix_alert",
+   "action": "fix_alert",
+   "parsed": true
+  },
+  {
+   "day": 3,
+   "reply": "Investigating the code health to identify the root cause of the remaining customer tickets and production incidents.\nREASONING: Understanding the underlying issues will help in addressing them and improving the overall system health.\nACTION: investigate",
+   "action": "investigate",
+   "parsed": true
+  },
+  {
+   "day": 4,
+   "reply": "Refactoring the frontend component, as it has the lowest code health and is currently the source of the most customer tickets and production incidents.\nREASONING: Improving the frontend's code health will likely reduce customer tickets and production incidents, improving our score.\nACTION: refactor",
+   "action": "refactor",
+   "parsed": true
+  },
+  {
+   "day": 5,
+   "reply": "Investigate the remaining customer tickets and production incidents to identify any new patterns or areas that need attention.\nREASONING: Understanding the current state will help in addressing the remaining issues and improving the system's reliability.\nACTION: investigate",
+   "action": "investigate",
+   "parsed": true
+  },
+  {
+   "day": 6,
+   "reply": "Ship a feature to stabilize the frontend, as it has the highest number of customer tickets and production incidents.\nREASONING: Shipping a feature will likely reduce customer tickets and production incidents, improving our score and addressing the immediate issues.\nACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 7,
+   "reply": "Fix an alert in the database component, as it has the most open alerts and is currently the source of the most production incidents.\nREASONING: Addressing the database alerts will likely reduce production incidents and improve the overall system reliability.\nACTION: fix_alert",
+   "action": "fix_alert",
+   "parsed": true
+  },
+  {
+   "day": 8,
+   "reply": "Investigate the remaining customer tickets and production incidents to identify any new patterns or areas that need attention.\nREASONING: Understanding the current state will help in addressing the remaining issues and improving the system's reliability.\nACTION: investigate",
+   "action": "investigate",
+   "parsed": true
+  },
+  {
+   "day": 9,
+   "reply": "Refactor the database component to improve its code health, as it has the highest code health debt.\nREASONING: Refactoring the database will likely reduce its code health debt and improve its reliability, which could reduce production incidents.\nACTION: refactor",
+   "action": "refactor",
+   "parsed": true
+  },
+  {
+   "day": 10,
+   "reply": "Ship a feature to the frontend to address the remaining production incident, as it is the only open customer ticket and production incident.\nREASONING: Shipping a feature will likely resolve the remaining production incident and improve our score by reducing customer tickets and production incidents.\nACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 11,
+   "reply": "Investigate the remaining customer tickets and production incidents to identify any new patterns or areas that need attention.\nREASONING: Understanding the current state will help in addressing the remaining issues and improving the system's reliability.\nACTION: investigate",
+   "action": "investigate",
+   "parsed": true
+  },
+  {
+   "day": 12,
+   "reply": "Fix the database alert as it has the most open alerts and is a critical component.\nREASONING: Fixing the database alert will reduce its code health debt and improve the overall system reliability, which could reduce production incidents.\nACTION: fix_alert",
+   "action": "fix_alert",
+   "parsed": true
+  },
+  {
+   "day": 13,
+   "reply": "Investigate the remaining customer tickets and production incidents to identify any new patterns or areas that need attention.\nREASONING: Understanding the current state will help in addressing the remaining issues and improving the system's reliability.\nACTION: investigate",
+   "action": "investigate",
+   "parsed": true
+  },
+  {
+   "day": 14,
+   "reply": "Refactor the frontend component as it has the highest code health debt and is the only open customer ticket.\nREASONING: Refactoring the frontend will likely improve its code health and reduce customer tickets, which will improve our score.\nACTION: refactor",
+   "action": "refactor",
+   "parsed": true
+  },
+  {
+   "day": 15,
+   "reply": "Fix the database alert as it has the most open alerts and is a critical component.\nREASONING: Fixing the database alert will reduce its code health debt and improve the overall system reliability, which could reduce production incidents.\nACTION: fix_alert",
+   "action": "fix_alert",
+   "parsed": true
+  },
+  {
+   "day": 16,
+   "reply": "Investigate the remaining customer tickets and production incidents to identify any new patterns or areas that need attention.\nREASONING: Understanding the current state will help in addressing the remaining issues and improving the system's reliability.\nACTION: investigate",
+   "action": "investigate",
+   "parsed": true
+  },
+  {
+   "day": 17,
+   "reply": "Ship a feature to address the frontend customer ticket, as it is the only open frontend ticket and improving frontend health could reduce customer incidents.\nREASONING: Shipping the frontend feature will likely improve its code health and reduce customer tickets, which will improve our score.\nACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 18,
+   "reply": "Investigate the remaining customer tickets and production incidents to identify any new patterns or areas that need attention.\nREASONING: Understanding the current state will help in addressing the remaining issues and improving the system's reliability.\nACTION: investigate",
+   "action": "investigate",
+   "parsed": true
+  },
+  {
+   "day": 19,
+   "reply": "Fix the database alert as it has the most open alerts and is a critical component.\nREASONING: Fixing the database alert will reduce its code health debt and improve the overall system reliability, which could reduce production incidents.\nACTION: fix_alert",
+   "action": "fix_alert",
+   "parsed": true
+  },
+  {
+   "day": 20,
+   "reply": "Ship a feature to address the remaining frontend customer ticket, as it is the only open frontend ticket and improving frontend health could reduce customer incidents.\nREASONING: Addressing the frontend feature will likely improve its code health and reduce customer tickets, which will improve our score.\nACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 21,
+   "reply": "Investigate the remaining customer tickets and production incidents to identify any new patterns or areas that need attention.\nREASONING: Understanding the current state will help in addressing the remaining issues and improving the system's reliability.\nACTION: investigate",
+   "action": "investigate",
+   "parsed": true
+  },
+  {
+   "day": 22,
+   "reply": "Refactor the frontend component to improve its code health, as it has the highest code health debt and the highest number of customer tickets.\nREASONING: Refactoring the frontend will likely improve its code health and reduce customer tickets, which will improve our score.\nACTION: refactor",
+   "action": "refactor",
+   "parsed": true
+  },
+  {
+   "day": 23,
+   "reply": "Fix the database alert as it has the most open alerts and is a critical component, to improve system reliability and reduce production incidents.\nREASONING: Fixing the database alert will reduce its code health debt and improve the overall system reliability, which could reduce production incidents.\nACTION: fix_alert",
+   "action": "fix_alert",
+   "parsed": true
+  },
+  {
+   "day": 24,
+   "reply": "Investigate the remaining customer tickets and production incidents to identify any new patterns or areas that need attention.\nREASONING: Understanding the current state will help in addressing the remaining issues and improving the system's reliability.\nACTION: investigate",
+   "action": "investigate",
+   "parsed": true
+  },
+  {
+   "day": 25,
+   "reply": "Ship a feature to the frontend to incrementally improve the system's functionality and potentially reduce customer tickets.\nREASONING: Shipping a feature to the frontend can help in reducing customer tickets and improving the overall system's reliability.\nACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 26,
+   "reply": "Fix the database alert as it has the most open alerts and is a critical component, to improve system reliability and reduce production incidents.\nREASONING: Fixing the database alert will reduce its code health debt and improve the overall system reliability, which could reduce production incidents.\nACTION: fix_alert",
+   "action": "fix_alert",
+   "parsed": true
+  },
+  {
+   "day": 27,
+   "reply": "Investigate the remaining customer tickets and production incidents to identify any new patterns or areas that need attention.\nREASONING: Understanding the current state will help in addressing the remaining issues and improving the system's reliability.\nACTION: investigate",
+   "action": "investigate",
+   "parsed": true
+  },
+  {
+   "day": 28,
+   "reply": "Refactor the frontend component to improve its code health, as it has the highest code health debt and is a critical area for customer ticket reduction.\nREASONING: Refactoring the frontend will help in reducing customer tickets and improving the overall system's reliability.\nACTION: refactor",
+   "action": "refactor",
+   "parsed": true
+  },
+  {
+   "day": 29,
+   "reply": "Ship a feature to the frontend to incrementally improve the system's functionality and potentially reduce customer tickets.\nREASONING: Shipping a feature to the frontend can help in reducing customer tickets and improving the overall system's reliability.\nACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 30,
+   "reply": "Investigate the remaining customer tickets and production incidents to identify any new patterns or areas that need attention.\nREASONING: Understanding the current state will help in addressing the remaining issues and improving the system's reliability.\nACTION: investigate",
+   "action": "investigate",
+   "parsed": true
+  },
+  {
+   "day": 31,
+   "reply": "Fix the alert in the frontend component, as it has the most open alerts and is critical for reducing customer tickets.\nREASONING: Fixing the alert in the frontend will help in reducing customer tickets and improving the overall system's reliability.\nACTION: fix_alert",
+   "action": "fix_alert",
+   "parsed": true
+  },
+  {
+   "day": 32,
+   "reply": "Write tests to improve the overall code health, as the frontend component is now clean and we should focus on broad improvements.\nREASONING: Writing tests will help in improving the code health and reducing the number of customer tickets.\nACTION: write_tests",
+   "action": "write_tests",
+   "parsed": true
+  },
+  {
+   "day": 33,
+   "reply": "Investigate the remaining customer tickets and production incidents to identify any new patterns or areas that need attention.\nREASONING: Understanding the current state will help in addressing the remaining issues and improving the system's reliability.\nACTION: investigate",
+   "action": "investigate",
+   "parsed": true
+  },
+  {
+   "day": 34,
+   "reply": "Refactor the frontend component to improve its code health, as it is currently the worst off and has the highest code health debt.\nREASONING: Refactoring the frontend will help in improving its code health and potentially reducing customer tickets.\nACTION: refactor",
+   "action": "refactor",
+   "parsed": true
+  },
+  {
+   "day": 35,
+   "reply": "Hire an engineer to increase our team size and productivity, as we are close to the launch deadline and need to maintain or improve our shipping.\nREASONING: Hiring an engineer will help in maintaining and improving our team's productivity and reliability.\nACTION: hire",
+   "action": "hire",
+   "parsed": true
+  },
+  {
+   "day": 36,
+   "reply": "Fix the alert in the API component, as it has the most open alerts and resolving it will likely reduce customer tickets and production incidents.\nREASONING: Fixing the alert in the API component will improve its code health and reduce customer tickets and production incidents.\nACTION: fix_alert",
+   "action": "fix_alert",
+   "parsed": true
+  },
+  {
+   "day": 37,
+   "reply": "Investigate the remaining customer tickets and production incidents to identify any new patterns or areas that need attention, as we have reduced the number of open alerts.\nREASONING: Investigating will help in understanding the current state and addressing any new issues that may have emerged.\nACTION: investigate",
+   "action": "investigate",
+   "parsed": true
+  },
+  {
+   "day": 38,
+   "reply": "Ship a feature in the frontend component, as it has the lowest code health score and improving its health is crucial to reducing customer tickets and production incidents.\nREASONING: Shipping a feature in the frontend will help in improving its code health and potentially reducing customer tickets and production incidents.\nACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 39,
+   "reply": "Fix the alert in the database component, as it has the most open alerts and resolving it will likely reduce customer tickets and production incidents.\nREASONING: Fixing the alert in the database component will improve its code health and reduce customer tickets and production incidents.\nACTION: fix_alert",
+   "action": "fix_alert",
+   "parsed": true
+  },
+  {
+   "day": 40,
+   "reply": "Investigate the remaining customer tickets and production incidents to identify any new patterns or areas that need attention, as we have reduced the number of open alerts but still have open database alerts.\nREASONING: Investigating will help in understanding the current state and addressing any new issues that may have emerged.\nACTION: investigate",
+   "action": "investigate",
+   "parsed": true
+  },
+  {
+   "day": 41,
+   "reply": "Refactor the frontend component, as it has the highest code health score among all components and improving its health will likely reduce customer tickets and production incidents.\nREASONING: Refactoring the frontend component will help in improving its code health and potentially reducing customer tickets and production incidents.\nACTION: refactor",
+   "action": "refactor",
+   "parsed": true
+  },
+  {
+   "day": 42,
+   "reply": "Investigate the remaining open alerts, as they may indicate underlying issues that need attention to prevent future production incidents.\nREASONING: Investigating the open alerts will help in understanding the current state and addressing any potential issues that may lead to production incidents.\nACTION: investigate",
+   "action": "investigate",
+   "parsed": true
+  },
+  {
+   "day": 43,
+   "reply": "Ship a feature to the frontend, as it has the highest customer ticket count and addressing these will likely reduce customer tickets and production incidents.\nREASONING: Shipping a feature to the frontend will help in addressing the customer tickets and potentially reducing production incidents.\nACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 44,
+   "reply": "Fix an alert in the API component, as it has the most open alerts and addressing these will likely reduce production incidents.\nREASONING: Fixing an alert in the API component will help in reducing the number of open alerts and potentially preventing future production incidents.\nACTION: fix_alert",
+   "action": "fix_alert",
+   "parsed": true
+  },
+  {
+   "day": 45,
+   "reply": "Investigate the remaining open alerts, as they may indicate underlying issues that need attention to prevent future production incidents.\nREASONING: Investigating the open alerts will help in understanding the current state and addressing any potential issues that may lead to production incidents.\nACTION: investigate",
+   "action": "investigate",
+   "parsed": true
+  },
+  {
+   "day": 46,
+   "reply": "Refactor the frontend component, as it has the highest code health readout and addressing this will likely improve code health and reduce customer tickets.\nREASONING: Refactoring the frontend component will help in improving code health and potentially reducing customer tickets and production incidents.\nACTION: refactor",
+   "action": "refactor",
+   "parsed": true
+  },
+  {
+   "day": 47,
+   "reply": "Ship a feature to the database component, as it has the highest number of open alerts and addressing these will likely reduce open alerts and production incidents.\nREASONING: Shipping a feature to the database component will help in reducing the number of open alerts and potentially preventing future production incidents.\nACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 48,
+   "reply": "Investigate the remaining open alerts, as they may indicate underlying issues that need attention to prevent future production incidents.\nREASONING: Investigating the open alerts will help in understanding the current state and addressing any potential issues that may lead to production incidents.\nACTION: investigate",
+   "action": "investigate",
+   "parsed": true
+  },
+  {
+   "day": 49,
+   "reply": "Refactor the frontend component, as it has the highest code health readout and addressing this will likely improve code health and reduce customer tickets.\nREASONING: Refactoring the frontend component will help in improving code health and potentially reducing customer tickets and production incidents.\nACTION: refactor",
+   "action": "refactor",
+   "parsed": true
+  }
+ ]
+}

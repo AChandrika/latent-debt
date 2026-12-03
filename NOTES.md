@@ -1,3 +1,12 @@
+## 2026-12-02 — Replication on Mac (M5), all 4 prompt versions, 10 seeds each
+Why: check which Windows findings hold on different hardware.
+Baselines: identical to Windows (deterministic environment).
+Replicated: v1 wastes about 2/3 of alert fixes (66% Windows, 62% Mac). Named hints drive fix_alert to about 280 on both machines (280 vs 279), with about 70% wasted and shipping near zero. Facts without names cut fix_alert by 70% (Windows) and 83% (Mac). Unaffordable hiring stays high. No LLM version beats the heuristic (9.03).
+Did not replicate: v2 being "reckless." Windows v2: score −1.04, 1.8 incidents. Mac v2: score 5.01, 0 incidents. The score ranking of v1 vs v2 flipped.
+What I think it means: behavioral patterns (what the model chooses and why) are robust. Score differences between prompt versions at 10 seeds are not. Future comparisons need 20+ seeds, or should focus on behavior metrics.
+Note: seeds 7–8 of some runs took 28–49 min because the Mac went to sleep. Results unaffected.
+
+
 1. State, actions and reward in latent-debt
 
 State: everything that's true about the world. In latent-debt that's the day, features shipped, team size, fatigue and budget. It also includes things the agent can't see:

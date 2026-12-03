@@ -1,10 +1,34 @@
 ## 2026-12-02 — First fine-tune: SFT of Qwen2.5-0.5B on the heuristic (LoRA, Mac M5)
-Setup: 5,000 examples (100 episodes, seeds 1000+, no overlap with test seeds) of today's observation → heuristic action. LoRA r=16, 1 epoch, lr 2e-4, batch 8. 625 steps, 75 min on MPS.
-Training: loss 0.33 → 0.02, token accuracy 88% → 99%.
-Results (seeds 0–9): untrained 0.5B: 0.00 (never shipped). Fine-tuned 0.5B: 6.38 ± 7.36, 14.5 features, 1.9 incidents. Heuristic (teacher): 9.28 ± 5.27, 15.5 features, 1.4 incidents. Best prompted 3B: 5.01, 5.0 features.
-What I think it means: a small model trained on 5,000 examples learns the shipping rhythm that no prompt could teach a 6x larger model. It recovers about 70% of the teacher's score, and copying can't do better than the teacher. Next: RL to try to beat it.
 
-Behavior check: wasted alert fixes 0 of 93 (prompted models: 62–72%). Shipping schedule matches the teacher almost exactly (7.0 / 4.2 / 4.8 / 3.0 / 7.1 vs 7.0 / 4.2 / 4.6 / 3.5 / 6.9). The untrained 0.5B chose "hire" on all 500 days. Gap: only 3 refactors vs about 28 expected. Refactor is just 6% of the training data and was mostly not learned, which likely explains the extra incidents (1.9 vs 1.4). Rare actions are the weak spot of imitation.
+**Question:** can a small model learn from examples what no prompt could teach a bigger one?
+**Setup:** 5,000 examples (100 episodes, seeds 1000+, no overlap with test seeds 0-9) of today's observation -> heuristic action. LoRA r=16, 1 epoch, lr 2e-4, batch 8. 625 steps, 75 min on MPS.
+**Commands:**
+- `python -m latent_debt.finetune.make_sft_data --seeds 100`
+- `python -m latent_debt.finetune.train_sft`
+- `python -m latent_debt.run --agent hf --adapter checkpoints/sft-qwen2.5-0.5b --seeds 10 --out results_mac`
+**Training:** loss 0.33 -> 0.02, token accuracy 88% -> 99%.
+
+**Results (seeds 0-9, all agents on the same worlds):**
+
+| Agent | Score | Features | Incidents |
+|---|---|---|---|
+| Greedy | -29.62 | 4.05 | 10.1 |
+| Qwen 0.5B, untrained | 0.00 | 0.00 | 0 |
+| Random | 4.84 | 8.64 | 0.2 |
+| Prompted 3B, best (v2, Mac) | 5.01 | 5.01 | 0 |
+| **Qwen 0.5B, fine-tuned** | **6.38 ± 7.36** | **14.52** | 1.9 |
+| Heuristic (teacher) | 9.28 ± 5.27 | 15.50 | 1.4 |
+
+**Behavior check:**
+- Wasted alert fixes: 0 of 93 (prompted models: 62-72%).
+- Shipping schedule matches the teacher almost exactly: 7.0 / 4.2 / 4.8 / 3.0 / 7.1 per 10-day block vs 7.0 / 4.2 / 4.6 / 3.5 / 6.9.
+- The untrained 0.5B chose "hire" on all 500 days (470 unaffordable).
+- **Gap:** only 3 refactors vs about 28 expected. Refactor is just 6% of the training data and was mostly not learned, which likely explains the extra incidents (1.9 vs 1.4).
+
+**What I think it means:** a 0.5B model trained on 5,000 examples learns the state tracking and shipping rhythm that no prompt taught a 6x larger model. It recovers about 70% of the teacher's score. Score differences at 10 seeds are noisy (±7), but the behavior differences are large. Rare actions are the weak spot of imitation.
+**Next:** (1) fix the refactor gap with 2 epochs or by weighting rare actions; (2) RL (GRPO) starting from this model, to try to beat the teacher.
+
+
 
 ## 2026-12-02 — Replication on Mac (M5), all 4 prompt versions, 10 seeds each
 

@@ -1,3 +1,31 @@
+## 2026-12-05 — SFT, 2 epochs: closing the refactor gap
+
+**Question:** does a second pass over the same data teach the rare refactor action and cut incidents?
+**Setup:** same 5,000 examples and settings as the 1-epoch run, 2 epochs. About 2.5 hours on MPS.
+**Command:** `python -m latent_debt.finetune.train_sft --epochs 2 --out checkpoints/sft-qwen2.5-0.5b-2ep`
+
+**Results (seeds 0-9):**
+
+| | 1 epoch | 2 epochs | Heuristic (teacher) |
+|---|---|---|---|
+| Score | 6.38 ± 7.36 | **8.22 ± 5.34** | 9.28 ± 5.27 |
+| Features | 14.52 | 14.78 | 15.50 |
+| Incidents | 1.9 | **1.5** | 1.4 |
+| Same action as the teacher | 87% (436/500) | **98% (491/500)** | 100% |
+| Refactors | 3 | **23** | 21 |
+| Wasted alert fixes | 0 of 93 | 0 of 92 | 0 |
+
+- Matched the teacher's score exactly on 5 of 10 seeds (identical decisions for all 50 days), and beat it on seed 1 (18.28 vs 12.1).
+- **Diagnosis confirmed:** after 1 epoch, 58 of 64 disagreements (91%) were missed refactors (the teacher would refactor; the model shipped or wrote tests). After 2 epochs, only 9 disagreements remained.
+
+**Insight:** along the 1-epoch model's own path, the teacher would have refactored 58 times, vs 21 times in the teacher's own games. Because the model didn't refactor, tickets kept climbing and created more situations where refactoring was right. Imitation mistakes push the model into situations the teacher rarely faces, and errors compound. This is the classic limitation of imitation learning.
+
+**What I think it means:** the second epoch closed most of the gap. The model reaches about 89% of the teacher's score. Imitation is near its limit; going past the teacher needs learning from rewards.
+**Next:** RL (GRPO) starting from this checkpoint, to try to beat the teacher.
+
+
+
+
 ## 2026-12-02 — First fine-tune: SFT of Qwen2.5-0.5B on the heuristic (LoRA, Mac M5)
 
 **Question:** can a small model learn from examples what no prompt could teach a bigger one?

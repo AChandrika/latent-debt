@@ -12,6 +12,9 @@ import collections
 import json
 import sys
 
+import random
+
+from .agents import heuristic_agent
 from .env import Config, LatentDebtEnv
 
 
@@ -21,12 +24,23 @@ def analyze(path: str) -> dict:
     wasted_hire = hire_total = 0
     investigate_total = acted_on_readout = 0
     ship_days = collections.Counter()
+    actions_total = collections.Counter()
+    agree = days = 0
+    disagreements = collections.Counter()   # (what the teacher would do, what the agent did)
 
     for ep in data["episodes"]:
         env = LatentDebtEnv()
         obs = env.reset(ep["seed"])
         actions = [s["action"] for s in ep["steps"]]
+        rng = random.Random(ep["seed"] + 10_000)
         for i, action in enumerate(actions):
+            teacher = heuristic_agent(obs, rng)
+            days += 1
+            actions_total[action] += 1
+            if action == teacher:
+                agree += 1
+            else:
+                disagreements[(teacher, action)] += 1
             if action == "fix_alert":
                 fix_total += 1
                 if sum(obs["open_alerts"].values()) == 0:
@@ -50,6 +64,9 @@ def analyze(path: str) -> dict:
         "fix_alert_with_no_open_alerts": f"{wasted_fix} of {fix_total}",
         "hire_without_enough_budget": f"{wasted_hire} of {hire_total}",
         "investigate_followed_by_a_concrete_action": f"{acted_on_readout} of {investigate_total}",
+        "action_counts": dict(actions_total.most_common()),
+        "same_action_as_heuristic": f"{agree} of {days} days ({agree / days:.0%})",
+        "top_disagreements (heuristic -> agent)": {f"{t} -> {a}": n for (t, a), n in disagreements.most_common(4)},
         "ships_per_episode_by_day_range": {f"days {d}-{d + 9}": round(c / n, 1)
                                            for d, c in sorted(ship_days.items())},
     }

@@ -1,3 +1,34 @@
+## Dec 8: DAgger
+
+Setup
+- Collected 2,500 on-policy states from the 2ep model with slip 0.1 (seeds 2000-2049),
+  relabeled each with the heuristic. Disagreement: 5.9% (vs ~2% on the teacher's own path).
+- Fine-tuned the 2ep adapter 1 more epoch on 5K original + 2.5K DAgger examples
+  (938 steps, 88.6 min on Mac MPS, final loss ~0.001; one grad-norm spike at step ~260, recovered).
+
+Results, 50 seeds
+| agent     | clean        | slip 0.1     |
+|-----------|--------------|--------------|
+| heuristic | 8.55 ± 8.22  | 8.56 ± 9.24  |
+| sft-2ep   | 9.30 ± 8.23  | 8.73 ± 8.82  |
+| dagger    | 8.55 ± 8.43  | 9.04 ± 9.02  |
+
+- Paired per-seed difference (dagger - 2ep): slip +0.31 ± 1.02 (17W/25L/8T), clean -1.05 ± 0.83.
+  No significant difference. All three agents are statistically tied.
+- DAgger's clean run matches the heuristic almost exactly (features 5.47/8.3/11.07/11.92 vs
+  5.47/8.3/11.09/11.95): it became a closer imitation of the teacher.
+
+Follow-up: heuristic at slip 0.3 = 10.79 ± 7.02 (16.16 features, 1.02 incidents)
+- Random actions make the teacher BETTER. They are mostly maintenance (tests, refactor, rest),
+  which lowers debt and prevents incidents. The heuristic over-ships.
+- So slip can't measure recovery in this env (noise helps), which is why DAgger showed nothing.
+
+Takeaways
+- The student has reached the teacher. Imitation is capped by the teacher, and this teacher is suboptimal.
+- Only reward can find the better policy -> next experiment is GRPO.
+- Bar for GRPO: beat 10.79, not just 8.55.
+- Resume: change "~70% of teacher's score" to "matched the teacher
+
 ## 2026-12-05 — SFT, 2 epochs: closing the refactor gap
 
 **Question:** does a second pass over the same data teach the rare refactor action and cut incidents?

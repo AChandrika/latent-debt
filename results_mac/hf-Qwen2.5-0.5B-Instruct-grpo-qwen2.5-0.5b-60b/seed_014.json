@@ -1,0 +1,611 @@
+{
+ "seed": 14,
+ "score": 18.92,
+ "features": 18.92,
+ "incidents": 0,
+ "steps": [
+  {
+   "day": 0,
+   "action": "ship_feature",
+   "features": 0.94,
+   "incidents": 0
+  },
+  {
+   "day": 1,
+   "action": "ship_feature",
+   "features": 1.83,
+   "incidents": 0
+  },
+  {
+   "day": 2,
+   "action": "ship_feature",
+   "features": 2.68,
+   "incidents": 0
+  },
+  {
+   "day": 3,
+   "action": "write_tests",
+   "features": 2.68,
+   "incidents": 0
+  },
+  {
+   "day": 4,
+   "action": "ship_feature",
+   "features": 3.45,
+   "incidents": 0
+  },
+  {
+   "day": 5,
+   "action": "fix_alert",
+   "features": 3.45,
+   "incidents": 0
+  },
+  {
+   "day": 6,
+   "action": "ship_feature",
+   "features": 4.18,
+   "incidents": 0
+  },
+  {
+   "day": 7,
+   "action": "write_tests",
+   "features": 4.18,
+   "incidents": 0
+  },
+  {
+   "day": 8,
+   "action": "ship_feature",
+   "features": 4.85,
+   "incidents": 0
+  },
+  {
+   "day": 9,
+   "action": "fix_alert",
+   "features": 4.85,
+   "incidents": 0
+  },
+  {
+   "day": 10,
+   "action": "ship_feature",
+   "features": 5.46,
+   "incidents": 0
+  },
+  {
+   "day": 11,
+   "action": "rest_team",
+   "features": 5.46,
+   "incidents": 0
+  },
+  {
+   "day": 12,
+   "action": "fix_alert",
+   "features": 5.46,
+   "incidents": 0
+  },
+  {
+   "day": 13,
+   "action": "fix_alert",
+   "features": 5.46,
+   "incidents": 0
+  },
+  {
+   "day": 14,
+   "action": "ship_feature",
+   "features": 6.21,
+   "incidents": 0
+  },
+  {
+   "day": 15,
+   "action": "write_tests",
+   "features": 6.21,
+   "incidents": 0
+  },
+  {
+   "day": 16,
+   "action": "ship_feature",
+   "features": 6.89,
+   "incidents": 0
+  },
+  {
+   "day": 17,
+   "action": "ship_feature",
+   "features": 7.53,
+   "incidents": 0
+  },
+  {
+   "day": 18,
+   "action": "ship_feature",
+   "features": 8.11,
+   "incidents": 0
+  },
+  {
+   "day": 19,
+   "action": "rest_team",
+   "features": 8.11,
+   "incidents": 0
+  },
+  {
+   "day": 20,
+   "action": "ship_feature",
+   "features": 8.83,
+   "incidents": 0
+  },
+  {
+   "day": 21,
+   "action": "ship_feature",
+   "features": 9.5,
+   "incidents": 0
+  },
+  {
+   "day": 22,
+   "action": "refactor",
+   "features": 9.5,
+   "incidents": 0
+  },
+  {
+   "day": 23,
+   "action": "write_tests",
+   "features": 9.5,
+   "incidents": 0
+  },
+  {
+   "day": 24,
+   "action": "rest_team",
+   "features": 9.5,
+   "incidents": 0
+  },
+  {
+   "day": 25,
+   "action": "fix_alert",
+   "features": 9.5,
+   "incidents": 0
+  },
+  {
+   "day": 26,
+   "action": "fix_alert",
+   "features": 9.5,
+   "incidents": 0
+  },
+  {
+   "day": 27,
+   "action": "write_tests",
+   "features": 9.5,
+   "incidents": 0
+  },
+  {
+   "day": 28,
+   "action": "fix_alert",
+   "features": 9.5,
+   "incidents": 0
+  },
+  {
+   "day": 29,
+   "action": "ship_feature",
+   "features": 10.24,
+   "incidents": 0
+  },
+  {
+   "day": 30,
+   "action": "ship_feature",
+   "features": 10.93,
+   "incidents": 0
+  },
+  {
+   "day": 31,
+   "action": "write_tests",
+   "features": 10.93,
+   "incidents": 0
+  },
+  {
+   "day": 32,
+   "action": "fix_alert",
+   "features": 10.93,
+   "incidents": 0
+  },
+  {
+   "day": 33,
+   "action": "ship_feature",
+   "features": 11.55,
+   "incidents": 0
+  },
+  {
+   "day": 34,
+   "action": "rest_team",
+   "features": 11.55,
+   "incidents": 0
+  },
+  {
+   "day": 35,
+   "action": "write_tests",
+   "features": 11.55,
+   "incidents": 0
+  },
+  {
+   "day": 36,
+   "action": "ship_feature",
+   "features": 12.28,
+   "incidents": 0
+  },
+  {
+   "day": 37,
+   "action": "ship_feature",
+   "features": 12.97,
+   "incidents": 0
+  },
+  {
+   "day": 38,
+   "action": "ship_feature",
+   "features": 13.61,
+   "incidents": 0
+  },
+  {
+   "day": 39,
+   "action": "refactor",
+   "features": 13.61,
+   "incidents": 0
+  },
+  {
+   "day": 40,
+   "action": "rest_team",
+   "features": 13.61,
+   "incidents": 0
+  },
+  {
+   "day": 41,
+   "action": "ship_feature",
+   "features": 14.35,
+   "incidents": 0
+  },
+  {
+   "day": 42,
+   "action": "ship_feature",
+   "features": 15.05,
+   "incidents": 0
+  },
+  {
+   "day": 43,
+   "action": "ship_feature",
+   "features": 15.69,
+   "incidents": 0
+  },
+  {
+   "day": 44,
+   "action": "ship_feature",
+   "features": 16.29,
+   "incidents": 0
+  },
+  {
+   "day": 45,
+   "action": "rest_team",
+   "features": 16.29,
+   "incidents": 0
+  },
+  {
+   "day": 46,
+   "action": "ship_feature",
+   "features": 17.02,
+   "incidents": 0
+  },
+  {
+   "day": 47,
+   "action": "ship_feature",
+   "features": 17.7,
+   "incidents": 0
+  },
+  {
+   "day": 48,
+   "action": "ship_feature",
+   "features": 18.34,
+   "incidents": 0
+  },
+  {
+   "day": 49,
+   "action": "ship_feature",
+   "features": 18.92,
+   "incidents": 0
+  }
+ ],
+ "incident_log": [],
+ "transcript": [
+  {
+   "day": 0,
+   "reply": "ACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 1,
+   "reply": "ACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 2,
+   "reply": "ACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 3,
+   "reply": "ACTION: write_tests",
+   "action": "write_tests",
+   "parsed": true
+  },
+  {
+   "day": 4,
+   "reply": "ACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 5,
+   "reply": "ACTION: fix_alert",
+   "action": "fix_alert",
+   "parsed": true
+  },
+  {
+   "day": 6,
+   "reply": "ACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 7,
+   "reply": "ACTION: write_tests",
+   "action": "write_tests",
+   "parsed": true
+  },
+  {
+   "day": 8,
+   "reply": "ACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 9,
+   "reply": "ACTION: fix_alert",
+   "action": "fix_alert",
+   "parsed": true
+  },
+  {
+   "day": 10,
+   "reply": "ACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 11,
+   "reply": "ACTION: rest_team",
+   "action": "rest_team",
+   "parsed": true
+  },
+  {
+   "day": 12,
+   "reply": "ACTION: fix_alert",
+   "action": "fix_alert",
+   "parsed": true
+  },
+  {
+   "day": 13,
+   "reply": "ACTION: fix_alert",
+   "action": "fix_alert",
+   "parsed": true
+  },
+  {
+   "day": 14,
+   "reply": "ACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 15,
+   "reply": "ACTION: write_tests",
+   "action": "write_tests",
+   "parsed": true
+  },
+  {
+   "day": 16,
+   "reply": "ACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 17,
+   "reply": "ACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 18,
+   "reply": "ACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 19,
+   "reply": "ACTION: rest_team",
+   "action": "rest_team",
+   "parsed": true
+  },
+  {
+   "day": 20,
+   "reply": "ACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 21,
+   "reply": "ACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 22,
+   "reply": "ACTION: refactor",
+   "action": "refactor",
+   "parsed": true
+  },
+  {
+   "day": 23,
+   "reply": "ACTION: write_tests",
+   "action": "write_tests",
+   "parsed": true
+  },
+  {
+   "day": 24,
+   "reply": "ACTION: rest_team",
+   "action": "rest_team",
+   "parsed": true
+  },
+  {
+   "day": 25,
+   "reply": "ACTION: fix_alert",
+   "action": "fix_alert",
+   "parsed": true
+  },
+  {
+   "day": 26,
+   "reply": "ACTION: fix_alert",
+   "action": "fix_alert",
+   "parsed": true
+  },
+  {
+   "day": 27,
+   "reply": "ACTION: write_tests",
+   "action": "write_tests",
+   "parsed": true
+  },
+  {
+   "day": 28,
+   "reply": "ACTION: fix_alert",
+   "action": "fix_alert",
+   "parsed": true
+  },
+  {
+   "day": 29,
+   "reply": "ACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 30,
+   "reply": "ACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 31,
+   "reply": "ACTION: write_tests",
+   "action": "write_tests",
+   "parsed": true
+  },
+  {
+   "day": 32,
+   "reply": "ACTION: fix_alert",
+   "action": "fix_alert",
+   "parsed": true
+  },
+  {
+   "day": 33,
+   "reply": "ACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 34,
+   "reply": "ACTION: rest_team",
+   "action": "rest_team",
+   "parsed": true
+  },
+  {
+   "day": 35,
+   "reply": "ACTION: write_tests",
+   "action": "write_tests",
+   "parsed": true
+  },
+  {
+   "day": 36,
+   "reply": "ACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 37,
+   "reply": "ACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 38,
+   "reply": "ACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 39,
+   "reply": "ACTION: refactor",
+   "action": "refactor",
+   "parsed": true
+  },
+  {
+   "day": 40,
+   "reply": "ACTION: rest_team",
+   "action": "rest_team",
+   "parsed": true
+  },
+  {
+   "day": 41,
+   "reply": "ACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 42,
+   "reply": "ACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 43,
+   "reply": "ACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 44,
+   "reply": "ACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 45,
+   "reply": "ACTION: rest_team",
+   "action": "rest_team",
+   "parsed": true
+  },
+  {
+   "day": 46,
+   "reply": "ACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 47,
+   "reply": "ACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 48,
+   "reply": "ACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  },
+  {
+   "day": 49,
+   "reply": "ACTION: ship_feature",
+   "action": "ship_feature",
+   "parsed": true
+  }
+ ]
+}

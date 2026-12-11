@@ -23,6 +23,8 @@ def main() -> None:
     p.add_argument("--lr", type=float, default=2e-4)
     p.add_argument("--lora-r", type=int, default=16)
     p.add_argument("--max-length", type=int, default=1024)
+    p.add_argument("--init-adapter", default=None,
+                   help="continue training an existing LoRA adapter instead of starting fresh")
     args = p.parse_args()
 
     import torch
@@ -58,7 +60,17 @@ def main() -> None:
     )
     lora = LoraConfig(r=args.lora_r, lora_alpha=2 * args.lora_r, lora_dropout=0.05,
                       target_modules="all-linear", task_type="CAUSAL_LM")
-    trainer = SFTTrainer(model=args.model, args=config, train_dataset=dataset, peft_config=lora)
+    if args.init_adapter:
+        from peft import PeftModel
+        from transformers import AutoModelForCausalLM, AutoTokenizer
+
+        base = AutoModelForCausalLM.from_pretrained(args.model)
+        model = PeftModel.from_pretrained(base, args.init_adapter, is_trainable=True)
+        tokenizer = AutoTokenizer.from_pretrained(args.init_adapter)
+        print(f"continuing from adapter {args.init_adapter}")
+        trainer = SFTTrainer(model=model, args=config, train_dataset=dataset, processing_class=tokenizer)
+    else:
+        trainer = SFTTrainer(model=args.model, args=config, train_dataset=dataset, peft_config=lora)
 
     start = time.time()
     trainer.train()

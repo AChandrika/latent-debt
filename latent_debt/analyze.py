@@ -31,16 +31,17 @@ def analyze(path: str) -> dict:
     for ep in data["episodes"]:
         env = LatentDebtEnv()
         obs = env.reset(ep["seed"])
-        actions = [s["action"] for s in ep["steps"]]
+        actions = [s["action"] for s in ep["steps"]]                  # what actually happened
+        chosen = [s.get("chosen", s["action"]) for s in ep["steps"]]   # what the agent picked
         rng = random.Random(ep["seed"] + 10_000)
         for i, action in enumerate(actions):
             teacher = heuristic_agent(obs, rng)
             days += 1
-            actions_total[action] += 1
-            if action == teacher:
+            actions_total[chosen[i]] += 1
+            if chosen[i] == teacher:
                 agree += 1
             else:
-                disagreements[(teacher, action)] += 1
+                disagreements[(teacher, chosen[i])] += 1
             if action == "fix_alert":
                 fix_total += 1
                 if sum(obs["open_alerts"].values()) == 0:

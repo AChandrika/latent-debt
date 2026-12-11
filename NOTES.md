@@ -1,3 +1,9 @@
+- Paired vs teacher (200 seeds): 2ep -0.66 ± 0.42 (better 87 / worse 72); GRPO -0.23 ± 0.51 (better 93 / worse 83).
+  GRPO is statistically tied with the teacher and closed ~2/3 of the SFT gap.
+  Students win more seeds but by small margins, and lose rarely but big (incident chains).
+- Final summary: imitation lands slightly below a suboptimal teacher; GRPO at this scale recovers most of
+  that gap; the teacher leaves ~30% headroom (slip 0.3: 11.81) that no learned agent has captured yet.
+
 ## Dec 8: DAgger
 
 Setup

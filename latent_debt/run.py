@@ -19,19 +19,27 @@ from .agents import BASELINES
 from .env import Config, LatentDebtEnv
 
 
-def run_episode(agent, seed: int, config: Config | None = None) -> dict:
+def run_episode(agent, seed: int, config: Config | None = None, slip: float = 0.0) -> dict:
+    """slip: chance that the chosen action is replaced by a random one (a messy world)."""
+    from .env import ACTIONS
+
     env = LatentDebtEnv(config)
     obs = env.reset(seed)
     rng = random.Random(seed + 10_000)   # agent's own randomness, separate from the world's
+    slip_rng = random.Random(seed + 20_000)
     if hasattr(agent, "reset"):
         agent.reset()
     steps, done, reward = [], False, 0.0
     while not done:
-        action = agent(obs, rng)
+        chosen = action = agent(obs, rng)
+        slipped = slip > 0 and slip_rng.random() < slip
+        if slipped:
+            action = slip_rng.choice(ACTIONS)
         obs, reward, done, info = env.step(action)
         steps.append({"day": obs["day"] - 1, "action": action,
                       "features": obs["features_shipped"],
-                      "incidents": obs["incidents_so_far"]})
+                      "incidents": obs["incidents_so_far"]}
+                     | ({"chosen": chosen, "slipped": True} if slipped else {}))
     result = {"seed": seed, "score": reward, "features": obs["features_shipped"],
               "incidents": obs["incidents_so_far"], "steps": steps,
               "incident_log": env.hidden_state()["incidents"]}
@@ -64,7 +72,7 @@ def features_by_day(results: list[dict], days: tuple = (10, 20, 30, 40, 50)) -> 
     return out
 
 
-def run_saved(agent, name: str, seeds: int, out: Path) -> list[dict]:
+def run_saved(agent, name: str, seeds: int, out: Path, slip: float = 0.0) -> list[dict]:
     """Slow agents (LLMs): save each episode as it finishes and skip seeds already done.
 
     Stop any time with Ctrl+C and run the same command again to pick up where you left off.
@@ -77,7 +85,7 @@ def run_saved(agent, name: str, seeds: int, out: Path) -> list[dict]:
             print(f"  seed {seed}: already done, skipping")
             continue
         start = time.time()
-        result = run_episode(agent, seed)
+        result = run_episode(agent, seed, slip=slip)
         path.write_text(json.dumps(result, indent=1))
         print(f"  seed {seed}: score {result['score']:>6}  incidents {result['incidents']}  "
               f"({(time.time() - start) / 60:.1f} min)", flush=True)
@@ -97,7 +105,10 @@ def run_llm(args, out: Path) -> tuple[str, list[dict]]:
         name += f"-prompt-{prompt}"      # separate folder, so v1 and v2 results never mix
     if hints:
         name += "-hints" if hints == "named" else f"-hints-{hints}"   # "named" keeps the original folder
-    return name, run_saved(agent, name, args.seeds, out)
+    slip = getattr(args, "slip", 0.0)
+    if slip:
+        name += f"-slip{slip:g}"
+    return name, run_saved(agent, name, args.seeds, out, slip=slip)
 
 
 def run_hf(args, out: Path) -> tuple[str, list[dict]]:
@@ -108,7 +119,10 @@ def run_hf(args, out: Path) -> tuple[str, list[dict]]:
     name += "-" + (re.sub(r"[^a-zA-Z0-9.]+", "-", Path(args.adapter).name) if args.adapter else "base")
     if args.prompt != "v1":
         name += f"-prompt-{args.prompt}"
-    return name, run_saved(agent, name, args.seeds, out)
+    slip = getattr(args, "slip", 0.0)
+    if slip:
+        name += f"-slip{slip:g}"
+    return name, run_saved(agent, name, args.seeds, out, slip=slip)
 
 
 def print_row(name: str, summary: dict) -> None:
@@ -130,6 +144,8 @@ def main() -> None:
                         "all = status for all 8 actions, facts = same facts with no action names")
     p.add_argument("--model", default="Qwen/Qwen2.5-0.5B-Instruct", help="hf: Hugging Face model")
     p.add_argument("--adapter", default=None, help="hf: path to a fine-tuned LoRA adapter")
+    p.add_argument("--slip", type=float, default=0.0,
+                   help="chance each action is replaced by a random one (tests robustness)")
     args = p.parse_args()
 
     out = Path(args.out)
@@ -141,7 +157,9 @@ def main() -> None:
         runs = {name: results}
     else:
         agents = dict(BASELINES) if args.agent == "all" else {args.agent: BASELINES[args.agent]}
-        runs = {n: [run_episode(a, seed) for seed in range(args.seeds)] for n, a in agents.items()}
+        suffix = f"-slip{args.slip:g}" if args.slip else ""
+        runs = {n + suffix: [run_episode(a, seed, slip=args.slip) for seed in range(args.seeds)]
+                for n, a in agents.items()}
 
     print(header)
     for name, results in runs.items():
